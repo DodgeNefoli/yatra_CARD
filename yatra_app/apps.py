@@ -1,0 +1,5 @@
+from django.apps import AppConfig
+
+class YatraAppConfig(AppConfig):
+    default_auto_field = 'django.db.models.BigAutoField'
+    name = 'yatra_app'
